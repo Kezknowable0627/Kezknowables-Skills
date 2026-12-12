@@ -1,93 +1,57 @@
 # Kezknowables-Skills
-# Learn for Fun
 
-[简体中文](README.md) · **English**
+[English](#english) · [简体中文](#简体中文) · [MIT License](LICENSE)
 
-Learn for Fun is an AI coaching skill for learning by doing. Bring a question, a rough draft, or something you want to do on your own. The coach starts with what you already know, gives you a small change to try, and uses the result to plan your next step.
+## English
 
-## Try it in a chat
+A collection of reusable AI agent skills by [可知 Kez](https://github.com/Kezknowable0627). Each skill gives your agent a way to handle a recurring task, so you can start a new chat without explaining the whole process again.
 
-Once the skill is installed, type `$learn-for-fun` followed by what you want to try. Here are three ways to start.
+**One folder per skill.** Browse the catalog, read the instructions, and install just the folders you need.
 
-| Where you are | A prompt you can use |
-| --- | --- |
-| Curious, still exploring | `$learn-for-fun I'm curious about history. How did travelers find their way around in ancient times? Give me two ways to explore that right now.` |
-| Five minutes to practice | `$learn-for-fun Help me practice English. A friend wants to have dinner on Friday, but I'd like to suggest Saturday. Send me an invitation, wait for my reply, then help me improve one thing.` |
-| Ready for a longer project | `$learn-for-fun I can get AI to build a web page, but I don't know how to check its work. I want to learn to test a simple expense tracker myself. Map out the essentials and let me try the first step today.` |
+### Skill catalog
 
-If you just need a quick answer or want the AI to complete a task for you, ask as usual. Those requests don't start a lesson or create a learning record.
+| Skill | When to use it | Instructions |
+| --- | --- | --- |
+| [Learn for Fun](learn-for-fun/) | Practice a new skill with short exercises tailored to your goals and experience. Save your progress between chats. | [SKILL.md](learn-for-fun/SKILL.md) |
 
-## What a session looks like
+### Install a skill
 
-Here's a sample exchange starting with a draft you already have.
+1. [Download the repository as a ZIP](https://github.com/Kezknowable0627/Kezknowables-Skills/archive/refs/heads/main.zip) and unzip it.
+2. Open the extracted folder. Copy the **entire folder** for the skill you want into your agent's skills directory. Keep any scripts and reference files alongside `SKILL.md`.
+3. Start a new chat and select the skill by name. In Codex, you can also type `$` and choose it from the list.
 
-> **You** — $learn-for-fun I want to open my podcast with a line that makes people curious. Here's my draft. “Last weekend I went home to clean out my old room.” Give me one hint and let me write it myself.
->
-> **Coach** — What did you find in that room that you thought you'd lost years ago?
->
-> **You** — Last weekend I found a key at the bottom of my old closet. The door it opened was torn out ten years ago.
->
-> **Coach** — When I heard “ten years ago,” I wanted to know who kept the key and why. You turned a routine chore into a question worth following. Next time, try putting two facts side by side that seem hard to reconcile.
+For example, a user-level Codex installation of Learn for Fun should have its entry file at `~/.agents/skills/learn-for-fun/SKILL.md`.
 
-Once you've chosen a goal, the coach records your draft, where you got stuck, and the hint you received. You can stop here. In a new chat with access to the same records, try this prompt.
+### Before you run a skill
 
-> $learn-for-fun Let's pick up my podcast opening. Show me my first draft and your hint. I'd like to try another version on my own.
+Open its `SKILL.md` to see when it applies, what it does, and which tools it uses. Check the `scripts/` folder for local code and `references/` for supporting material, where available. Requirements vary by skill.
 
-## How the plan changes as you learn
+[Report a problem or suggest a skill](https://github.com/Kezknowable0627/Kezknowables-Skills/issues). For a bug report, include the skill name, the client you used, what you expected, and what happened. Remove private information from any examples.
 
-- **Still exploring?** The coach offers two or three concrete situations or a short sample. You choose a direction before the coach creates a record.
-- **Have a specific goal?** You get material to work with and a decision to make. For a larger project, the coach maps the core skills, prerequisites, related areas, common pitfalls, and possible extensions. You'll see what to practice today and when the rest might matter.
-- **Already practicing?** Skip what you can do independently. If you get stuck, try a smaller step or a different example. A tiring day changes the pace for that session. Interests and preferences you explicitly share stay with the topic.
-- **Changing direction or raising the bar?** The coach updates the plan and checks your earlier work against the new standard. You only practice what remains. A passing question won't change your goal.
-- **Reached your goal?** The coach highlights a technique you can reuse, generates a progress dashboard, and offers one to three related directions. You choose whether to continue. If you struggle with a skill later, the record keeps both the original achievement and the new difficulty.
+---
 
-### Reading your progress
+## 简体中文
 
-If you can do two of three skills independently, the dashboard shows **2/3**. The overall goal has its own criteria. If you set out to follow a demonstration, doing so successfully can meet that goal. You can raise the standard when you're ready to try it alone.
+这里收录了[可知 Kez](https://github.com/Kezknowable0627) 整理的 AI Agent 技能。把经常要向 AI 交代的做事方法写进 Skill，下次开新对话，选中它就能沿用这套方法。
 
-For hands-on goals, describe what you observed after trying the action. The coach records predictions separately from observations. The scripts check that the required details are present. They can't verify actions on your device independently, so the assessment depends on what you report and how the coach records it.
+**一个文件夹对应一个技能。** 先看目录，找到适合自己的用法，按需安装。
 
-## Installation and requirements
+### 技能目录
 
-1. Unzip the package and place the entire `learn-for-fun` folder in your client's skills directory. For the Codex setup used here, the entry file is `~/.agents/skills/learn-for-fun/SKILL.md`. Skip this step if the skill is already available.
-2. In a new chat, select **Learn for Fun** or type `$learn-for-fun` followed by your goal.
-3. Local records and HTML dashboards require a client that can run Python 3 and write to the records directory. The scripts use only the Python standard library. When planning a broader course, the coach checks relevant sources online and flags claims it can't verify if access is limited.
+| 技能 | 适合什么时候用 | 使用说明 |
+| --- | --- | --- |
+| [Learn for Fun](learn-for-fun/) | 想边做边学时，教练会根据你的基础和目标安排小练习，记录进度，方便下次接着学。 | [SKILL.md](learn-for-fun/SKILL.md) |
 
-**Chat-only sessions work too.** If the coach can't save your progress, it gives you a summary when you stop. Copy it into your next chat to bring back your goal, what you did, what you learned, what you set aside, and what to try next.
+### 安装方法
 
-**Language support.** You can ask the coach to work with you in English. The built-in dashboard labels, generated record headings, and command-line messages are currently in Chinese.
+1. [下载仓库 ZIP 压缩包](https://github.com/Kezknowable0627/Kezknowables-Skills/archive/refs/heads/main.zip)并解压。
+2. 打开解压后的目录，选中需要的技能，**将它的整个文件夹**复制到客户端的技能目录。保留 `SKILL.md` 和同目录下的脚本、参考资料。
+3. 新开一个对话，按名称选择技能。在 Codex 里也可以输入 `$`，从列表中选择。
 
-## Local records and dashboards
+以 Codex 为例，给当前用户安装 Learn for Fun 后，入口文件应位于 `~/.agents/skills/learn-for-fun/SKILL.md`。
 
-Each topic lives in `~/.learn-for-fun/topics/<slug>/` by default. If you set `LEARN_FOR_FUN_HOME`, its absolute path replaces `~/.learn-for-fun`. Use the same location across sessions.
+### 使用前看哪里
 
-| File | What it contains |
-| --- | --- |
-| `state.json` | The full topic record the coach reads when you return |
-| `roadmap.md` | Your current goal, learning path, and topics set aside for later |
-| `progress.md` | Practice attempts, visible results, and sticking points |
-| `dashboard.html` | An offline snapshot generated on request. Ask the coach to refresh it for the latest progress. |
+先读技能目录里的 `SKILL.md`，了解适用场景、工作流程和需要的工具。如果目录中还有 `scripts/` 和 `references/`，可以分别查看会在本机运行的脚本和配套参考资料。具体运行条件以各技能的说明为准。
 
-Your records live separately from the skill. Back up the entire topic folder. A dashboard or session summary may include your original work or personal preferences, so check it before sharing.
-
-### Optional terminal commands
-
-You can ask the coach to look up your progress. To check it yourself, run these commands in a shell. Adjust the first line if you installed the skill elsewhere.
-
-```sh
-skill_dir="$HOME/.agents/skills/learn-for-fun"
-store="$skill_dir/scripts/learning_store.py"
-python3 -B "$store" list
-```
-
-Find your topic identifier in the first column. Replace `podcast` with that identifier and use the same shell to view progress, print a session summary, or refresh the dashboard.
-
-```sh
-topic="podcast"
-python3 -B "$store" show --slug "$topic"
-python3 -B "$store" export-digest --slug "$topic"
-python3 -B "$skill_dir/scripts/render_dashboard.py" --slug "$topic"
-```
-
-If a topic is missing in a new chat, check the records directory first. If your records are in an older location, give the coach the old directory and topic identifier. The `import-topic` command copies that topic, leaves the original intact, and stops if the destination already has the same identifier.
-
+欢迎[反馈问题或提议新技能](https://github.com/Kezknowable0627/Kezknowables-Skills/issues)。反馈问题时，请写明技能名称、使用的客户端、预期结果和实际表现。附上示例前，请先删去个人信息。
