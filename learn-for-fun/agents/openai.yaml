@@ -1,4 +1,0 @@
-interface:
-  display_name: "Learn for Fun"
-  short_description: "从一点好奇开始，亲手做出可见变化，在学习看板上接着上次的成果走"
-  default_prompt: "用 $learn-for-fun 陪我从一件好奇的小事开始，让我亲手试出第一个变化。"
